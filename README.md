@@ -2,8 +2,6 @@
 
 ### Hey, I'm Rayek 👋
 
-I buy hardware, find what's missing, and fix it myself.
-
 </div>
 
 ---
